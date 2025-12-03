@@ -1,0 +1,17 @@
+[project]
+name = "mcp-test"
+version = "0.1.0"
+description = "MCP Test Project"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "TBBC-AI"}]
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "ruff>=0.1.0",
+    "mypy>=1.0",
+    "pytest-cov>=4.0",
+]
